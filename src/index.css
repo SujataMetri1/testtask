@@ -1,0 +1,22 @@
+body{
+  height: 100px;
+  padding: 20px;
+  background-color: black;
+  color: white;
+}
+.span{
+  justify-content: baseline;
+}
+.card{
+  height: 100px;
+  width:100px;
+  background-color:black;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.356);
+display: grid;
+  place-items: center;
+  border-radius: 8px;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
